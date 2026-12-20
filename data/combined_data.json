@@ -5,8 +5,8 @@
       "MES",
       "伏羲"
     ],
-    "updateTime": "2026-12-02 08:54:29",
-    "dateRange": "10-10 至 11-19",
+    "updateTime": "2026-12-20 12:12:01",
+    "dateRange": "10-10 至 12-20",
     "days": 3,
     "totalRecords": 9,
     "mesRecords": 8,
@@ -16,37 +16,37 @@
   "dates": [
     "10-10",
     "10-11",
-    "11-19"
+    "12-20"
   ],
-  "today": "12-02",
-  "yesterday": "12-01",
+  "today": "12-20",
+  "yesterday": "12-19",
   "dates7d": [
-    "11-26",
-    "11-27",
-    "11-28",
-    "11-29",
-    "11-30",
-    "12-01",
-    "12-02"
+    "12-14",
+    "12-15",
+    "12-16",
+    "12-17",
+    "12-18",
+    "12-19",
+    "12-20"
   ],
-  "updateTime": "2026-12-02 08:54",
-  "dateRangeText": "11-26 至 12-02（近 7 天）",
+  "updateTime": "2026-12-20 12:12",
+  "dateRangeText": "12-14 至 12-20（近 7 天）",
   "kpi": {
-    "today": 0,
-    "todayDelta": 0,
+    "today": 1,
+    "todayDelta": 1,
     "todayDeltaPct": "0.0",
     "yesterday": 0,
     "ytdDelta": 0,
     "ytdDeltaPct": "0.0",
-    "total7d": 0,
-    "total7dDelta": -1,
-    "total7dDeltaPct": "-100.0",
+    "total7d": 1,
+    "total7dDelta": 1,
+    "total7dDeltaPct": "0.0",
     "avg7d": 0,
     "todayRetain48h": 0,
     "yesterdayRetain48h": 0,
     "totalRetain48h": 0,
-    "totalDelete48h": 0,
-    "todayDelete48h": 0,
+    "totalDelete48h": 1,
+    "todayDelete48h": 1,
     "retainRate48h": 0.0,
     "todayRetainRate48h": 0.0
   },
@@ -72,12 +72,12 @@
       "fuxiCount": 0
     },
     {
-      "date": "11-19",
+      "date": "12-20",
       "count": 1,
       "addCount": 1,
-      "retain48h": 1,
-      "delete48h": 0,
-      "retainRate48h": 100.0,
+      "retain48h": 0,
+      "delete48h": 1,
+      "retainRate48h": 0.0,
       "mesCount": 0,
       "fuxiCount": 1
     }
@@ -123,17 +123,17 @@
       "key": "g1",
       "name": "郑州五组",
       "leader": "锦安",
-      "today": 0,
+      "today": 1,
       "yesterday": 0,
-      "d7": 0,
+      "d7": 1,
       "anchors": [
         "张新淼"
       ],
       "anchorDetail": {
         "张新淼": {
-          "today": 0,
+          "today": 1,
           "yesterday": 0,
-          "d7": 0
+          "d7": 1
         }
       }
     }
@@ -141,7 +141,7 @@
   "anchor": {
     "today": {
       "周璞": 0,
-      "张新淼": 0,
+      "张新淼": 1,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -155,14 +155,14 @@
     },
     "d7": {
       "周璞": 0,
-      "张新淼": 0,
+      "张新淼": 1,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
     },
     "todayAdd": {
       "周璞": 0,
-      "张新淼": 0,
+      "张新淼": 1,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -176,7 +176,7 @@
     },
     "d7Add": {
       "周璞": 0,
-      "张新淼": 0,
+      "张新淼": 1,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -212,16 +212,16 @@
   },
   "grade": {
     "today": {
-      "高三": 0
+      "高一": 1
     },
     "yesterday": {
-      "高三": 0
+      "高一": 0
     },
     "d7": {
-      "高三": 0
+      "高一": 1
     },
     "grades": [
-      "高三"
+      "高一"
     ]
   },
   "sourceBreakdown": {
@@ -230,12 +230,12 @@
       "MES": 8
     },
     "retain": {
-      "伏羲": 1,
+      "伏羲": 0,
       "MES": 8
     },
     "byDate": {
       "伏羲": {
-        "11-19": 1
+        "12-20": 1
       },
       "MES": {
         "10-11": 1,
@@ -254,18 +254,18 @@
   ],
   "detail": [
     {
-      "date": "11-19",
+      "date": "12-20",
       "channel": "KOC内部纯资料-张新淼",
       "anchor": "张新淼",
       "count": 1,
       "addCount": 1,
-      "retain48h": 1,
-      "delete48h": 0,
+      "retain48h": 0,
+      "delete48h": 1,
       "retainRate48h": 0.0,
       "source": "伏羲",
       "group": "郑州五组",
       "contentType": "",
-      "grade": "高三",
+      "grade": "高一",
       "plan": "",
       "groupLeader": ""
     },

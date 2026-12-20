@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "fuxi_api",
-    "updateTime": "2026-12-02 16:54:29",
-    "dateRange": "11-19 至 11-19",
+    "updateTime": "2026-12-20 20:12:01",
+    "dateRange": "12-20 至 12-20",
     "days": 1,
     "totalRecords": 1,
     "channelFilter": "KOC"
   },
   "dates": [
-    "11-19"
+    "12-20"
   ],
-  "today": "11-19",
-  "yesterday": "11-19",
-  "updateTime": "2026-12-02 16:54",
-  "dateRangeText": "11-19 至 11-19（1 天）",
+  "today": "12-20",
+  "yesterday": "12-20",
+  "updateTime": "2026-12-20 20:12",
+  "dateRangeText": "12-20 至 12-20（1 天）",
   "kpi": {
     "today": 1,
     "todayDelta": 0,
@@ -25,43 +25,43 @@
     "ytdDelta": 0,
     "ytdDeltaPct": "0.0",
     "avg7d": 1,
-    "todayRetain48h": 1,
-    "totalRetain48h": 1,
-    "totalDelete48h": 0,
-    "retainRate48h": 100.0,
-    "todayRetainRate48h": 100.0
+    "todayRetain48h": 0,
+    "totalRetain48h": 0,
+    "totalDelete48h": 1,
+    "retainRate48h": 0.0,
+    "todayRetainRate48h": 0.0
   },
   "daily": [
     {
-      "date": "11-19",
+      "date": "12-20",
       "count": 1,
       "addCount": 1,
-      "retain48h": 1,
-      "delete48h": 0,
-      "retainRate48h": 100.0
+      "retain48h": 0,
+      "delete48h": 1,
+      "retainRate48h": 0.0
     }
   ],
   "grade": {
     "today": {
-      "高三": 1
+      "高一": 1
     },
     "yesterday": {
-      "高三": 1
+      "高一": 1
     },
     "todayAdd": {
-      "高三": 1
+      "高一": 1
     },
     "yesterdayAdd": {
-      "高三": 1
+      "高一": 1
     },
     "todayRetain": {
-      "高三": 1
+      "高一": 0
     },
     "yesterdayRetain": {
-      "高三": 1
+      "高一": 0
     },
     "grades": [
-      "高三"
+      "高一"
     ]
   },
   "anchor": {
@@ -78,10 +78,10 @@
       "张新淼": 1
     },
     "todayRetain": {
-      "张新淼": 1
+      "张新淼": 0
     },
     "yesterdayRetain": {
-      "张新淼": 1
+      "张新淼": 0
     },
     "anchors": [
       "张新淼"
@@ -89,15 +89,15 @@
   },
   "detail": [
     {
-      "date": "11-19",
+      "date": "12-20",
       "channel": "KOC内部纯资料-张新淼",
       "anchor": "张新淼",
-      "grade": "高三",
+      "grade": "高一",
       "plan": "",
       "source": "",
       "addCount": 1,
-      "delete48h": 0,
-      "retain48h": 1,
+      "delete48h": 1,
+      "retain48h": 0,
       "count": 1,
       "group": "郑州五组"
     }
