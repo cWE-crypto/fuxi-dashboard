@@ -5,7 +5,7 @@
       "MES",
       "伏羲"
     ],
-    "updateTime": "2026-12-20 21:29:29",
+    "updateTime": "2026-12-21 01:12:48",
     "dateRange": "10-10 至 12-20",
     "days": 3,
     "totalRecords": 9,
@@ -18,25 +18,25 @@
     "10-11",
     "12-20"
   ],
-  "today": "12-20",
-  "yesterday": "12-19",
+  "today": "12-21",
+  "yesterday": "12-20",
   "dates7d": [
-    "12-14",
     "12-15",
     "12-16",
     "12-17",
     "12-18",
     "12-19",
-    "12-20"
+    "12-20",
+    "12-21"
   ],
-  "updateTime": "2026-12-20 21:29",
-  "dateRangeText": "12-14 至 12-20（近 7 天）",
+  "updateTime": "2026-12-21 01:12",
+  "dateRangeText": "12-15 至 12-21（近 7 天）",
   "kpi": {
-    "today": 1,
-    "todayDelta": 1,
-    "todayDeltaPct": "0.0",
-    "yesterday": 0,
-    "ytdDelta": 0,
+    "today": 0,
+    "todayDelta": -1,
+    "todayDeltaPct": "-100.0",
+    "yesterday": 1,
+    "ytdDelta": 1,
     "ytdDeltaPct": "0.0",
     "total7d": 1,
     "total7dDelta": 1,
@@ -46,7 +46,7 @@
     "yesterdayRetain48h": 0,
     "totalRetain48h": 0,
     "totalDelete48h": 1,
-    "todayDelete48h": 1,
+    "todayDelete48h": 0,
     "retainRate48h": 0.0,
     "todayRetainRate48h": 0.0
   },
@@ -123,16 +123,16 @@
       "key": "g1",
       "name": "郑州五组",
       "leader": "锦安",
-      "today": 1,
-      "yesterday": 0,
+      "today": 0,
+      "yesterday": 1,
       "d7": 1,
       "anchors": [
         "张新淼"
       ],
       "anchorDetail": {
         "张新淼": {
-          "today": 1,
-          "yesterday": 0,
+          "today": 0,
+          "yesterday": 1,
           "d7": 1
         }
       }
@@ -141,14 +141,14 @@
   "anchor": {
     "today": {
       "周璞": 0,
-      "张新淼": 1,
+      "张新淼": 0,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
     },
     "yesterday": {
       "周璞": 0,
-      "张新淼": 0,
+      "张新淼": 1,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -162,14 +162,14 @@
     },
     "todayAdd": {
       "周璞": 0,
-      "张新淼": 1,
+      "张新淼": 0,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
     },
     "yesterdayAdd": {
       "周璞": 0,
-      "张新淼": 0,
+      "张新淼": 1,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -212,10 +212,10 @@
   },
   "grade": {
     "today": {
-      "高一": 1
+      "高一": 0
     },
     "yesterday": {
-      "高一": 0
+      "高一": 1
     },
     "d7": {
       "高一": 1
