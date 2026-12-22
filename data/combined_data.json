@@ -5,7 +5,7 @@
       "MES",
       "伏羲"
     ],
-    "updateTime": "2026-12-21 17:51:32",
+    "updateTime": "2026-12-22 00:26:42",
     "dateRange": "10-10 至 12-20",
     "days": 3,
     "totalRecords": 9,
@@ -18,26 +18,26 @@
     "10-11",
     "12-20"
   ],
-  "today": "12-21",
-  "yesterday": "12-20",
+  "today": "12-22",
+  "yesterday": "12-21",
   "dates7d": [
-    "12-15",
     "12-16",
     "12-17",
     "12-18",
     "12-19",
     "12-20",
-    "12-21"
+    "12-21",
+    "12-22"
   ],
-  "updateTime": "2026-12-21 17:51",
-  "dateRangeText": "12-15 至 12-21（近 7 天）",
+  "updateTime": "2026-12-22 00:26",
+  "dateRangeText": "12-16 至 12-22（近 7 天）",
   "kpi": {
     "today": 0,
-    "todayDelta": -1,
-    "todayDeltaPct": "-100.0",
-    "yesterday": 1,
-    "ytdDelta": 1,
-    "ytdDeltaPct": "0.0",
+    "todayDelta": 0,
+    "todayDeltaPct": "0.0",
+    "yesterday": 0,
+    "ytdDelta": -1,
+    "ytdDeltaPct": "-100.0",
     "total7d": 1,
     "total7dDelta": 1,
     "total7dDeltaPct": "0.0",
@@ -124,7 +124,7 @@
       "name": "郑州五组",
       "leader": "锦安",
       "today": 0,
-      "yesterday": 1,
+      "yesterday": 0,
       "d7": 1,
       "anchors": [
         "张新淼"
@@ -132,7 +132,7 @@
       "anchorDetail": {
         "张新淼": {
           "today": 0,
-          "yesterday": 1,
+          "yesterday": 0,
           "d7": 1
         }
       }
@@ -148,7 +148,7 @@
     },
     "yesterday": {
       "周璞": 0,
-      "张新淼": 1,
+      "张新淼": 0,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -169,7 +169,7 @@
     },
     "yesterdayAdd": {
       "周璞": 0,
-      "张新淼": 1,
+      "张新淼": 0,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -215,7 +215,7 @@
       "高一": 0
     },
     "yesterday": {
-      "高一": 1
+      "高一": 0
     },
     "d7": {
       "高一": 1
