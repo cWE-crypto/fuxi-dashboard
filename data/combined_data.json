@@ -5,7 +5,7 @@
       "MES",
       "伏羲"
     ],
-    "updateTime": "2026-12-22 21:25:18",
+    "updateTime": "2026-12-23 02:13:59",
     "dateRange": "10-10 至 12-20",
     "days": 3,
     "totalRecords": 9,
@@ -18,26 +18,26 @@
     "10-11",
     "12-20"
   ],
-  "today": "12-22",
-  "yesterday": "12-21",
+  "today": "12-23",
+  "yesterday": "12-22",
   "dates7d": [
-    "12-16",
     "12-17",
     "12-18",
     "12-19",
     "12-20",
     "12-21",
-    "12-22"
+    "12-22",
+    "12-23"
   ],
-  "updateTime": "2026-12-22 21:25",
-  "dateRangeText": "12-16 至 12-22（近 7 天）",
+  "updateTime": "2026-12-23 02:13",
+  "dateRangeText": "12-17 至 12-23（近 7 天）",
   "kpi": {
     "today": 0,
     "todayDelta": 0,
     "todayDeltaPct": "0.0",
     "yesterday": 0,
-    "ytdDelta": -1,
-    "ytdDeltaPct": "-100.0",
+    "ytdDelta": 0,
+    "ytdDeltaPct": "0.0",
     "total7d": 1,
     "total7dDelta": 1,
     "total7dDeltaPct": "0.0",
