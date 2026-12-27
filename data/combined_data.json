@@ -5,7 +5,7 @@
       "MES",
       "伏羲"
     ],
-    "updateTime": "2026-12-26 20:49:05",
+    "updateTime": "2026-12-27 00:39:19",
     "dateRange": "10-10 至 12-20",
     "days": 3,
     "totalRecords": 9,
@@ -18,19 +18,19 @@
     "10-11",
     "12-20"
   ],
-  "today": "12-26",
-  "yesterday": "12-25",
+  "today": "12-27",
+  "yesterday": "12-26",
   "dates7d": [
-    "12-20",
     "12-21",
     "12-22",
     "12-23",
     "12-24",
     "12-25",
-    "12-26"
+    "12-26",
+    "12-27"
   ],
-  "updateTime": "2026-12-26 20:49",
-  "dateRangeText": "12-20 至 12-26（近 7 天）",
+  "updateTime": "2026-12-27 00:39",
+  "dateRangeText": "12-21 至 12-27（近 7 天）",
   "kpi": {
     "today": 0,
     "todayDelta": 0,
@@ -38,14 +38,14 @@
     "yesterday": 0,
     "ytdDelta": 0,
     "ytdDeltaPct": "0.0",
-    "total7d": 1,
-    "total7dDelta": 1,
-    "total7dDeltaPct": "0.0",
+    "total7d": 0,
+    "total7dDelta": -1,
+    "total7dDeltaPct": "-100.0",
     "avg7d": 0,
     "todayRetain48h": 0,
     "yesterdayRetain48h": 0,
     "totalRetain48h": 0,
-    "totalDelete48h": 1,
+    "totalDelete48h": 0,
     "todayDelete48h": 0,
     "retainRate48h": 0.0,
     "todayRetainRate48h": 0.0
@@ -125,7 +125,7 @@
       "leader": "锦安",
       "today": 0,
       "yesterday": 0,
-      "d7": 1,
+      "d7": 0,
       "anchors": [
         "张新淼"
       ],
@@ -133,7 +133,7 @@
         "张新淼": {
           "today": 0,
           "yesterday": 0,
-          "d7": 1
+          "d7": 0
         }
       }
     }
@@ -155,7 +155,7 @@
     },
     "d7": {
       "周璞": 0,
-      "张新淼": 1,
+      "张新淼": 0,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -176,7 +176,7 @@
     },
     "d7Add": {
       "周璞": 0,
-      "张新淼": 1,
+      "张新淼": 0,
       "曲雅": 0,
       "梁梦婷": 0,
       "郭云波": 0
@@ -218,7 +218,7 @@
       "高一": 0
     },
     "d7": {
-      "高一": 1
+      "高一": 0
     },
     "grades": [
       "高一"
