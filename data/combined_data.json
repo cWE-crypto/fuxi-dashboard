@@ -5,7 +5,7 @@
       "MES",
       "伏羲"
     ],
-    "updateTime": "2026-12-31 16:19:08",
+    "updateTime": "2026-12-31 22:37:57",
     "dateRange": "10-10 至 12-20",
     "days": 3,
     "totalRecords": 9,
@@ -29,7 +29,7 @@
     "12-30",
     "12-31"
   ],
-  "updateTime": "2026-12-31 16:19",
+  "updateTime": "2026-12-31 22:37",
   "dateRangeText": "12-25 至 12-31（近 7 天）",
   "kpi": {
     "today": 0,
@@ -212,16 +212,16 @@
   },
   "grade": {
     "today": {
-      "--": 0
+      "高一": 0
     },
     "yesterday": {
-      "--": 0
+      "高一": 0
     },
     "d7": {
-      "--": 0
+      "高一": 0
     },
     "grades": [
-      "--"
+      "高一"
     ]
   },
   "sourceBreakdown": {
@@ -265,7 +265,7 @@
       "source": "伏羲",
       "group": "郑州五组",
       "contentType": "",
-      "grade": "--",
+      "grade": "高一",
       "plan": "",
       "groupLeader": ""
     },
