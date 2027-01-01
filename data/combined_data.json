@@ -5,7 +5,7 @@
       "MES",
       "伏羲"
     ],
-    "updateTime": "2027-01-01 03:45:09",
+    "updateTime": "2027-01-01 12:40:57",
     "dateRange": "10-10 至 12-20",
     "days": 3,
     "totalRecords": 9,
@@ -29,7 +29,7 @@
     "12-31",
     "01-01"
   ],
-  "updateTime": "2027-01-01 03:45",
+  "updateTime": "2027-01-01 12:40",
   "dateRangeText": "12-26 至 01-01（近 7 天）",
   "kpi": {
     "today": 0,
